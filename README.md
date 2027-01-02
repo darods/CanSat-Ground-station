@@ -2,7 +2,7 @@
 
 Real-time telemetry monitoring interface for CanSats and On-Board Computers (OBCs). Displays altitude, 3-axis acceleration, 3-axis gyroscope, pressure, temperature, speed, battery, and free-fall status in real-time.
 
-Modernized to support **Linux**, **macOS**, and **Windows 11** using modern Python tooling ([`uv`](https://github.com/astral-sh/uv)), Python 3.10+, and **PyQt6** / **PyQt5**.
+Modernized to support **Linux**, **macOS**, and **Windows 11** using modern Python tooling ([`uv`](https://github.com/astral-sh/uv)), Python 3.11+, and **PyQt6** / **PyQt5**.
 
 ![Ground Station Interface](https://i.imgur.com/zDY3DnY.gif)
 
@@ -134,7 +134,7 @@ Everything runs on **GitHub Actions and is free** — no paid tier needed:
 ## 📦 Stack & Compatibility
 
 - **Package Manager**: [`uv`](https://astral-sh.github.io/uv/)
-- **Python**: `>=3.10`
+- **Python**: `>=3.11`
 - **UI Framework**: PyQt6 / PyQt5 (`pyqtgraph`)
 - **Hardware Interface**: `pyserial`
 - **Math & Data**: `numpy`
