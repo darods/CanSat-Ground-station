@@ -2,7 +2,7 @@
 
 Interfaz de monitoreo de telemetría en tiempo real para CanSats y Computadoras de A Bordo (OBCs). Muestra altitud, aceleración en 3 ejes, giroscopio en 3 ejes, presión barométrica, temperatura, velocidad, estado de batería y caída libre.
 
-Modernizado para funcionar en **Linux**, **macOS** y **Windows 11** utilizando herramientas modernas de Python ([`uv`](https://github.com/astral-sh/uv)), Python 3.10+ y **PyQt6** / **PyQt5**.
+Modernizado para funcionar en **Linux**, **macOS** y **Windows 11** utilizando herramientas modernas de Python ([`uv`](https://github.com/astral-sh/uv)), Python 3.11+ y **PyQt6** / **PyQt5**.
 
 ![Interfaz Estación Terrena](https://i.imgur.com/zDY3DnY.gif)
 
@@ -87,7 +87,7 @@ Los datos pueden guardarse en `flight_data.csv` en tiempo real haciendo clic en 
 ## 📦 Tecnologías y Compatibilidad
 
 - **Gestor de paquetes**: [`uv`](https://astral-sh.github.io/uv/)
-- **Python**: `>=3.10`
+- **Python**: `>=3.11`
 - **Interfaz gráfica**: PyQt6 / PyQt5 (`pyqtgraph`)
 - **Conexión serie**: `pyserial`
 - **Cálculos**: `numpy`

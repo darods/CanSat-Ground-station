@@ -7,7 +7,7 @@ name = "cansat-ground-station"
 version = "0.2.0"
 description = "Cross-platform real-time telemetry ground station interface for CanSats and OBCs"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [
     { name = "LIDER - ATL Research Group" }
@@ -50,7 +50,7 @@ filterwarnings = [
 
 [tool.ruff]
 # Keep ruff aligned with the project's Python floor.
-target-version = "py310"
+target-version = "py311"
 src = ["."]
 exclude = [".venv", ".git"]
 
